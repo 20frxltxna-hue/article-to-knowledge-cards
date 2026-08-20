@@ -1,0 +1,4 @@
+interface:
+  display_name: "知识卡片生成器"
+  short_description: "把文章或 Markdown/TXT 文件转换成 5~8 张结构化知识卡片，每张聚焦一个核心知识点"
+  default_prompt: "使用 $make-knowledge-cards 把我提供的文章转换成知识卡片，每张卡片只讲一个知识点，只提取原文有的信息，不要编造。"
